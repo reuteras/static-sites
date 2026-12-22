@@ -1,0 +1,7 @@
+{
+    "tracking": "N",
+    "same-party": [
+        "reuteras.com",
+    ],
+    "policy": "/.well-known/dnt-policy.txt"
+}
