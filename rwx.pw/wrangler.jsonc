@@ -1,11 +1,17 @@
-// Cloudflare Worker with static files only (no code). Settings: README.md.
+// Cloudflare Worker: static files, plus a script for /feeds/it.xml.
+// Settings: README.md.
 {
   "name": "rwx-pw",
+  "main": "src/index.js",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./public",
-    "not_found_handling": "404-page"
+    "binding": "ASSETS",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/feeds/it.xml"]
   },
+  // No id: Cloudflare creates the namespace at the first deploy and keeps it.
+  "kv_namespaces": [{ "binding": "FEEDS" }],
   // Set to false when the site's own domain works.
   "workers_dev": true,
   "preview_urls": false

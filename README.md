@@ -1,6 +1,7 @@
 # static-sites
 
-Small static sites hosted on Cloudflare Workers (static files only, no code).
+Small static sites hosted on Cloudflare Workers. They are static files only,
+except for one feed on `rwx.pw`, which a small script serves.
 There is no build step: each directory is its own Worker, with its settings
 in `wrangler.jsonc` and the files it serves in `public/`.
 
@@ -8,7 +9,7 @@ in `wrangler.jsonc` and the files it serves in `public/`.
 |---------------|-------------------------------------------------------------------------------------------------------------|------------------------------------------------|
 | `cdn.rwx.pw`  | <https://cdn.rwx.pw>                                                                                        | `images/pr.svg`, the BIMI logo of reuteras.net |
 | `placeholder` | espressohouse.coffee, ongoing.today, reuteras.me, reuteras.net, reuteras.se, reuterås.se, each with `www.` | Placeholder page, `robots.txt`, `.well-known/` |
-| `rwx.pw`      | <https://rwx.pw>                                                                                            | The same as `placeholder`, in its own Worker  |
+| `rwx.pw`      | <https://rwx.pw>                                                                                            | The same as `placeholder`, and `/feeds/it.xml` |
 
 - `https://cdn.rwx.pw/images/pr.svg` is in the DNS record
   `default._bimi.reuteras.net`. Don't move or rename the file.
@@ -17,6 +18,19 @@ in `wrangler.jsonc` and the files it serves in `public/`.
 - `robots.txt` and `.well-known/` in `placeholder` and `rwx.pw` are copies of the files in
   [reuteras.com](https://github.com/reuteras/reuteras.com)
   (`content/extras/`). `security.txt` is signed: copy it, don't edit it.
+
+## The feed on rwx.pw
+
+[raindrop2rss](https://github.com/reuteras/raindrop2rss) runs on a server and
+uploads `it.xml` to a Workers KV namespace when it has changed.
+`rwx.pw/src/index.js` serves it at <https://rwx.pw/feeds/it.xml>. The address
+is public and has subscribers: don't change it. The other files in
+`rwx.pw/public/feeds/` make the feed readable in a browser and are copies of
+`resources/` in raindrop2rss.
+
+The first deploy creates the namespace (binding `FEEDS`). Until the first
+upload the feed answers 503. raindrop2rss needs the namespace ID, the account
+ID and an API token with the permission Workers KV Storage: Edit.
 
 ## Cloudflare settings
 
