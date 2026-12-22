@@ -1,0 +1,9 @@
+# Go away!
+User-agent: *
+Disallow: /
+Noindex: /
+
+# We'll make an exception for you.
+User-agent: FediFetcher
+Disallow:
+Noindex:

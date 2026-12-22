@@ -1,0 +1,11 @@
+/* https://indieweb.org/indieweb.txt */
+
+/* Tools */
+  A list of tools my site leverages to implement IndieWeb functionality.
+  - GitHub: https://github.com/
+  - Pelican: https://getpelican.com/
+  - Python: https://python.org/
+  - Vim: https://vim.org/
+
+/* Strategies */
+  I am really just beginning the IndieWeb evolution for this site.
