@@ -1,0 +1,28 @@
+{
+    "publisherVendorsVersion": 1,
+    "globalVendorListVersion": 1,
+    "updatedAt": "2023-08-12T14:16:00.000Z",
+    "vendors": [
+        {
+            "id": 1,
+            "Name": "IndieAuth",
+            "Resources": [
+                "https://indieauth.com/auth",
+                "https://tokens.indieauth.com/token"
+            ],
+            "Purposes": [
+                "Identity and authorization"
+            ]
+        },
+        {
+            "id": 2,
+            "Name": "Pelican",
+            "Resources": [
+                "https://getpelican.com/"
+            ],
+            "Purposes": [
+                "Static site generator"
+            ]
+        }
+    ]
+}

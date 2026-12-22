@@ -1,0 +1,2 @@
+# RFC 9116 location; nginx rewrote this path too.
+/security.txt /.well-known/security.txt 301

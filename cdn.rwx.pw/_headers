@@ -1,0 +1,16 @@
+# Cloudflare Pages response headers (was the cdn.rwx.pw server block in
+# nginx). Everything here is public and may be loaded from any site.
+
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  Permissions-Policy: geolocation=(), microphone=()
+  Access-Control-Allow-Origin: *
+  Access-Control-Allow-Methods: GET, HEAD, OPTIONS
+  Cross-Origin-Resource-Policy: cross-origin
+
+/images/*
+  Cache-Control: public, max-age=604800
+
+/images/*.svg
+  Content-Type: image/svg+xml
