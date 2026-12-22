@@ -1,6 +1,6 @@
 // Cloudflare Worker with static files only (no code). Settings: README.md.
 {
-  "name": "placeholder",
+  "name": "static-sites",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./public",

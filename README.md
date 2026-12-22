@@ -25,7 +25,7 @@ the Worker → Settings → Build):
 
 | Setting                      | Value                                                                              |
 |------------------------------|------------------------------------------------------------------------------------|
-| Worker name                  | `name` in `wrangler.jsonc`: `cdn-rwx-pw`, `placeholder` or `rwx-pw`                |
+| Worker name                  | `name` in `wrangler.jsonc`: `cdn-rwx-pw`, `static-sites` (for `placeholder`) or `rwx-pw` |
 | Production branch            | `main`                                                                             |
 | Builds for other branches    | Off                                                                                |
 | Root directory               | The directory, for example `placeholder`                                           |
@@ -33,7 +33,7 @@ the Worker → Settings → Build):
 | Deploy command               | `npx wrangler@4.173.1 deploy` (the default takes the newest release, however new) |
 | Build watch paths            | Include `<directory>/*`                                                            |
 
-Custom domains of `placeholder`: all twelve names (`reuterås.se` as
+Custom domains of `static-sites`: all twelve names (`reuterås.se` as
 `xn--reuters-jxa.se`). Dependabot doesn't update the wrangler version; bump
 it by hand, to a release that is at least a week old.
 
