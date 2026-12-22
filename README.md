@@ -29,13 +29,12 @@ the Worker → Settings → Build):
 | Production branch            | `main`                                                                             |
 | Builds for other branches    | Off                                                                                |
 | Root directory               | The directory, for example `placeholder`                                           |
-| Build command                | Empty                                                                              |
-| Deploy command               | `npx wrangler@4.173.1 deploy` (the default takes the newest release, however new) |
+| Build command                | `exit 0`                                                                           |
+| Deploy command               | `npx wrangler deploy` (the default)                                                |
 | Build watch paths            | Include `<directory>/*`                                                            |
 
 Custom domains of `static-sites`: all twelve names (`reuterås.se` as
-`xn--reuters-jxa.se`). Dependabot doesn't update the wrangler version; bump
-it by hand, to a release that is at least a week old.
+`xn--reuters-jxa.se`).
 
 ## Checks
 
