@@ -18,6 +18,9 @@ in `wrangler.jsonc` and the files it serves in `public/`.
 - `robots.txt` and `.well-known/` in `placeholder` and `rwx.pw` are copies of the files in
   [reuteras.com](https://github.com/reuteras/reuteras.com)
   (`content/extras/`). `security.txt` is signed: copy it, don't edit it.
+  It expires 2027-04-01. Cloudflare's managed security.txt is off on purpose,
+  because it can't serve a signed file, so ignore the "Security.txt not
+  configured" insight.
 
 ## The feed on rwx.pw
 
