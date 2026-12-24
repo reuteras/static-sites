@@ -2,26 +2,40 @@
 Hash: SHA512
 
 Contact: mailto:security@reuteras.com
-Expires: 2027-04-01T07:04:00.000Z
+Expires: 2027-12-23T00:00:00.000Z
 Encryption: https://reuteras.com/pgp-key.txt
 Preferred-Languages: en, sv
 Canonical: https://reuteras.com/.well-known/security.txt
+Canonical: https://rwx.pw/.well-known/security.txt
+Canonical: https://espressohouse.coffee/.well-known/security.txt
+Canonical: https://www.espressohouse.coffee/.well-known/security.txt
+Canonical: https://ongoing.today/.well-known/security.txt
+Canonical: https://www.ongoing.today/.well-known/security.txt
+Canonical: https://reuteras.me/.well-known/security.txt
+Canonical: https://www.reuteras.me/.well-known/security.txt
+Canonical: https://reuteras.net/.well-known/security.txt
+Canonical: https://www.reuteras.net/.well-known/security.txt
+Canonical: https://reuteras.se/.well-known/security.txt
+Canonical: https://www.reuteras.se/.well-known/security.txt
+Canonical: https://xn--reuters-jxa.se/.well-known/security.txt
+Canonical: https://www.xn--reuters-jxa.se/.well-known/security.txt
 -----BEGIN PGP SIGNATURE-----
 Version: GnuPG v2
 
-iQKTBAEBCgB9FiEErXbzjIB8b6yqYZn2TL6raeNeGDMFAmTLUg1fFIAAAAAALgAo
-aXNzdWVyLWZwckBub3RhdGlvbnMub3BlbnBncC5maWZ0aGhvcnNlbWFuLm5ldEFE
-NzZGMzhDODA3QzZGQUNBQTYxOTlGNjRDQkVBQjY5RTM1RTE4MzMACgkQTL6raeNe
-GDO6ahAAu45NjJB/qzRG55D2HKP2yaqP+oRK+HNA196Qz14qYKCdQ5RCGBchk5ch
-mprbBhvUt4ybqxiH6jbSfjWaXSMbua9jAWyMvZHRtmd5X44XxAgAvjaZzct0veGV
-5jbUc0fQVYZGlSIrSsZEZ/fpmIHQEcHy7pXahI4SEDjQP1GvTFj6ho2jG6+iMUsn
-XMgFGCrHrlHk6xz+ljWmvMAOSxLNeWinSq0fTQMP8KmRNU8OTC9w8p7IOU8NvJYV
-944drSAJGtu3TCZfCNQDsc3b37n8bqQk24XkvDprQo8tlj124ksdW0iyjhKWBhvD
-nGL+9YOKaP/nvwcxKnqqWn3rXKz+EBDqYJymt48bwx4/aFhBjZtDC6QqYXiF32+j
-BZdW1st51njMaqnHlpiVF9jzk9NQuXUklB3k27PNyCYUFs9wnAqhOjYj8sh48jnM
-U2lbK7GvbwjvPve/0HlEZdgqsJK2h35w0UgGpt5sU6h8E2Tcx78A157GOYjJi8p+
-IuSyUB91SiPZpcgvHLUCcSZ+e3dSIMVUwvST3PkATWLsIgsj3MQlRAMN11TTdQ9+
-oo+Se+lpDrwN+QBddZX+juI4Fi5JRyZEVUYsRQaF0TWcye0IUeoC0yTYFCobW81R
-+WTE+183otxiHcwQoS+aj+0E+qtgJebjf46EUvncn63g9oqWwmU=
-=DJYk
+iQKvBAEBCgCZFiEErXbzjIB8b6yqYZn2TL6raeNeGDMFAmss3KkbFIAAAAAABAAO
+bWFudTIsMi41KzEuMTIsMCwzXxSAAAAAAC4AKGlzc3Vlci1mcHJAbm90YXRpb25z
+Lm9wZW5wZ3AuZmlmdGhob3JzZW1hbi5uZXRBRDc2RjM4QzgwN0M2RkFDQUE2MTk5
+RjY0Q0JFQUI2OUUzNUUxODMzAAoJEEy+q2njXhgzU4MP/Rkjwazs5Oay2WayPQvQ
+i8hkip974ME+m/6SKET14vnifVpR3Brl5IBZKA2QsKBNMgkWAiCdGWGOuo7ty/JX
+GV+H6xMMMlzjkeAmJZvSvCpx05nLPjL3mr2t5JiwWuyVQlTEDuIPINRtsFw6cg5l
++SFJfKlHlFJCvcAP0MeAZ/A7M8KNWCLRwCjJ/Oajwb+jMIXa8FaixeFFiS3UUMLX
+j8WHufMHALEG8mf1JzkcbiafL7PiS8/sLHhF9Lc89O+1BVQFhiG/JeYIFWUswrwu
+aTBhIoWhTCq9luGcp41kg6vR0Js4vbOLylzvfVQbzvoV9vioA0Oj3q86waqJByb4
+KuNPeRev4Aya7DZ5fuX1OqHP9bNrX6uexPT7stg5qaJbJHZnsIHWCwr8ky8OQzAa
+qF2lvSoPCokhU9eYAC/vjbGB4cDTy7inYBpLXT57+N2MclW/MC4sAmjKn1zhhZzX
+w6QyRcPYiHc/ybZXxzZjn6L33Ftr/UgSuhPCjn3uGnqHSDq1D7fOHmhRXY4B668I
+j2y41ctSQSK+CRDWu+HLFwtNVG4g2hexpuCBGXFHrrtGt1Ru8Zme9aUu6WA5u90O
+Mj4/kgeE25wyuDloABgculfZ1phkOSJ1+T3pZWr42QjuvcbvV4D3BEYZbghNL3Xk
+M2oLSQ2986nRLW5blH7XRuks
+=6e+p
 -----END PGP SIGNATURE-----
