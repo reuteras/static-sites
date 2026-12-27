@@ -1,5 +1,7 @@
 # static-sites
 
+<img src="assets/logo.png" alt="static-sites icon" width="96">
+
 Small static sites hosted on Cloudflare Workers. They are static files only,
 except for one feed on `rwx.pw`, which a small script serves.
 There is no build step: each directory is its own Worker, with its settings
